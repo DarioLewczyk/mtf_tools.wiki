@@ -25,7 +25,7 @@ pip install git+https://github.com/DarioLewczyk/mtf_tools.git
 
 ## Option B: Clone and install locally (best if you want to customize the package yourself)
 ```bash
-git clone [https://github.com/DarioLewczyk/mtf_tools.git](https://github.com/DarioLewczyk/mtf_tools.git)
+git clone https://github.com/DarioLewczyk/mtf_tools.git
 cd mtf_tools
 pip install .
 ```
